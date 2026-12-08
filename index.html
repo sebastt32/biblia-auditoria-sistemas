@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblia de Auditoría de Sistemas: ISO/IEC 27001 e ISO/IEC 27002</title>
+  <meta name="description" content="Consulta rápida de controles, evidencias, pruebas y riesgos de ISO/IEC 27001:2022 e ISO/IEC 27002:2022 para el auditor de sistemas.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera__titulo">
+      <h1>Biblia de Auditoría de Sistemas</h1>
+      <p>ISO/IEC 27001:2022 e ISO/IEC 27002:2022</p>
+    </div>
+    <div class="buscador">
+      <label for="busqueda">Buscar por palabra clave, numeral, control o concepto</label>
+      <div class="buscador__campo">
+        <input id="busqueda" type="search" autocomplete="off" spellcheck="false"
+               placeholder="Por ejemplo: respaldos, 8.13, contraseñas">
+        <button id="limpiar" type="button" hidden>Quitar filtros</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="cuerpo">
+    <aside class="indice" aria-label="Filtros de consulta">
+      <section>
+        <h2>Bloques del marco</h2>
+        <ul id="bloques" class="bloques"></ul>
+      </section>
+      <section>
+        <h2>Índice de palabras clave</h2>
+        <ul id="claves" class="claves"></ul>
+      </section>
+    </aside>
+
+    <main>
+      <p id="estado" class="estado" role="status" aria-live="polite"></p>
+      <div id="fichas" class="fichas"></div>
+    </main>
+  </div>
+
+  <footer class="pie">
+    <p>Herramienta de consulta. Las fichas resumen el marco con redacción propia y no reemplazan el texto oficial de las normas.</p>
+  </footer>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
