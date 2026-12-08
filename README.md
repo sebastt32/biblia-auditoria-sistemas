@@ -4,6 +4,8 @@ Herramienta de consulta rápida para el auditor sobre **ISO/IEC 27001:2022** e *
 
 Examen final de Auditoría de Sistemas, Ingeniería de Sistemas.
 
+**Aplicación publicada:** https://sebastt32.github.io/biblia-auditoria-sistemas/
+
 ## Qué hace
 
 - Busca en tiempo real por palabra clave, numeral, control o concepto.
@@ -15,7 +17,7 @@ Es solo de consulta. No guarda datos ni genera informes.
 
 ## Cómo ejecutarla
 
-No necesita instalación ni conexión a internet.
+Se puede usar directamente en el enlace de arriba. Para ejecutarla en el computador no necesita instalación ni conexión a internet.
 
 1. Descargue o clone este repositorio.
 2. Abra `index.html` en cualquier navegador.
